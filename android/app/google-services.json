@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "560056308771",
+    "project_id": "projek-pengaduan",
+    "storage_bucket": "projek-pengaduan.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:560056308771:android:6ba5bf87afa60da5b34d96",
+        "android_client_info": {
+          "package_name": "com.example.aplikasipengaduan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6TBxIxumwfiB7YiSwjW7-YGOZ6n76odE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
